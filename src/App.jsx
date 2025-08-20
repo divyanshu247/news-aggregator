@@ -2,7 +2,7 @@ import {useState} from 'react';
 import {useEffect} from 'react';
 import './App.css';
 import Navbar from './Navbar';
-const API_KEY='200fcdecf8624b80aa5407fd32196bd6';
+const API_KEY=import.meta.env.VITE_API_KEY;
 
 function App(){
   const [articles,setArticles]=useState([]);
